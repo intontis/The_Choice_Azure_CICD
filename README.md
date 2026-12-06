@@ -156,9 +156,9 @@ The_Choice_Azure_CICD/
 │   ├── schema.sql
 │   └── seed.py
 │
-├── docs/
-│   └── images/
-│       └── image.png
+├── images/
+│   └── image.png
+│   └── ArgoCD.png       
 │
 ├── tests/
 │
