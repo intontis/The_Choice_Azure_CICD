@@ -66,6 +66,8 @@ flowchart TD
 
 ### Pipeline stages
 
+![ArgoCD_check](images/ArgoCD.png)
+
 #### 1. Continuous Integration — Test
 
 Azure Pipelines validates pull requests targeting `main` and runs the configured pipeline for changes to `main`.
